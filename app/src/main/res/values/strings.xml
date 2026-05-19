@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AdSight AI</string>
+    <string name="title_dashboard">Campaign Dashboard</string>
+    <string name="title_qa">Ask AdSight AI</string>
+    <string name="title_report">Portfolio Report</string>
+    <string name="btn_analyze">Generate AI Analysis</string>
+    <string name="btn_generate_report">Generate Portfolio Report</string>
+    <string name="hint_ask">Ask about your campaigns…</string>
+    <string name="loading_campaigns">Loading campaigns…</string>
+</resources>

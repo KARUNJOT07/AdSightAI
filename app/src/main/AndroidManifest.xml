@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AdSightAI">
+
+        <!-- Entry point -->
+        <activity
+            android:name=".ui.dashboard.DashboardActivity"
+            android:exported="true"
+            android:label="AdSight AI"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.detail.CampaignDetailActivity"
+            android:exported="false"
+            android:label="Campaign Detail"
+            android:parentActivityName=".ui.dashboard.DashboardActivity" />
+
+        <activity
+            android:name=".ui.qa.QAActivity"
+            android:exported="false"
+            android:label="Ask AI"
+            android:windowSoftInputMode="adjustResize"
+            android:parentActivityName=".ui.dashboard.DashboardActivity" />
+
+        <activity
+            android:name=".ui.report.AIReportActivity"
+            android:exported="false"
+            android:label="AI Report"
+            android:parentActivityName=".ui.dashboard.DashboardActivity" />
+
+    </application>
+</manifest>
